@@ -1,0 +1,13 @@
+[options]
+mode prove
+depth 25
+
+[engines]
+smtbmc boolector
+
+[script]
+read -formal -D FORMAL fifo.v
+prep -top fifo
+
+[files]
+fifo.v

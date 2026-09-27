@@ -39,9 +39,7 @@ module fifo(
   assign empty = ((wr_ptr - rd_ptr) == 0) ? 1'b1 : 1'b0; 
   assign full  = ((wr_ptr - rd_ptr) == 31) ? 1'b1 : 1'b0; 
 
-  // -------------------------------------------------------
   // FORMAL VERIFICATION PROPERTIES
-  // -------------------------------------------------------
   `ifdef FORMAL
 
     // Track whether we've seen at least one clock edge
